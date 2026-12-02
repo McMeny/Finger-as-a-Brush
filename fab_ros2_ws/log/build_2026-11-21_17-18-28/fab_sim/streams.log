@@ -1,0 +1,21 @@
+[6.063s] Invoking command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim': PYTHONPATH=/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/build --no-deps symlink_data --force
+[8.330s] running develop
+[8.807s] running egg_info
+[8.811s] writing fab_sim.egg-info/PKG-INFO
+[8.823s] writing dependency_links to fab_sim.egg-info/dependency_links.txt
+[8.834s] writing entry points to fab_sim.egg-info/entry_points.txt
+[8.842s] writing requirements to fab_sim.egg-info/requires.txt
+[8.847s] writing top-level names to fab_sim.egg-info/top_level.txt
+[8.963s] reading manifest file 'fab_sim.egg-info/SOURCES.txt'
+[9.156s] writing manifest file 'fab_sim.egg-info/SOURCES.txt'
+[9.196s] running build_ext
+[9.201s] Creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages/fab-sim.egg-link (link to .)
+[9.248s] Installing reference_path script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/fab_sim
+[9.307s] 
+[9.313s] Installed /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim
+[9.318s] running symlink_data
+[9.390s] symbolically linking /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/resource/fab_sim -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/ament_index/resource_index/packages
+[9.434s] symbolically linking /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/package.xml -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim
+[9.474s] symbolically linking /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/models/ackermann_car.xml -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/models
+[9.502s] error: [Errno 2] No such file or directory: '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/models/bicycle_car.xml'
+[9.523s] Invoked command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim' returned '1': PYTHONPATH=/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/build --no-deps symlink_data --force

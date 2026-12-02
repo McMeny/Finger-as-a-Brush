@@ -1,0 +1,20 @@
+[6.735s] Invoking command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim': PYTHONPATH=/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fab_sim build --build-base /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/build install --record /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/install.log --single-version-externally-managed install_data
+[8.916s] running egg_info
+[8.928s] writing ../../build/fab_sim/fab_sim.egg-info/PKG-INFO
+[8.942s] writing dependency_links to ../../build/fab_sim/fab_sim.egg-info/dependency_links.txt
+[8.952s] writing entry points to ../../build/fab_sim/fab_sim.egg-info/entry_points.txt
+[8.962s] writing requirements to ../../build/fab_sim/fab_sim.egg-info/requires.txt
+[8.970s] writing top-level names to ../../build/fab_sim/fab_sim.egg-info/top_level.txt
+[9.029s] reading manifest file '../../build/fab_sim/fab_sim.egg-info/SOURCES.txt'
+[9.147s] writing manifest file '../../build/fab_sim/fab_sim.egg-info/SOURCES.txt'
+[9.155s] running build
+[9.159s] running build_py
+[9.189s] running install
+[9.196s] running install_lib
+[9.342s] running install_data
+[9.411s] running install_egg_info
+[9.442s] removing '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages/fab_sim-0.0.0-py3.10.egg-info' (and everything under it)
+[9.599s] Copying ../../build/fab_sim/fab_sim.egg-info to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages/fab_sim-0.0.0-py3.10.egg-info
+[10.918s] running install_scripts
+[11.108s] writing list of installed files to '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/install.log'
+[11.137s] Invoked command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim' returned '0': PYTHONPATH=/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fab_sim build --build-base /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/build install --record /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/install.log --single-version-externally-managed install_data

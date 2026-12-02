@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing fab_sim.egg-info/PKG-INFO
+writing dependency_links to fab_sim.egg-info/dependency_links.txt
+writing entry points to fab_sim.egg-info/entry_points.txt
+writing requirements to fab_sim.egg-info/requires.txt
+writing top-level names to fab_sim.egg-info/top_level.txt
+reading manifest file 'fab_sim.egg-info/SOURCES.txt'
+writing manifest file 'fab_sim.egg-info/SOURCES.txt'
+running build_ext
+Creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages/fab-sim.egg-link (link to .)
+Installing reference_path script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/fab_sim
+
+Installed /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim
+running symlink_data
+symbolically linking /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/resource/fab_sim -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/ament_index/resource_index/packages
+symbolically linking /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/package.xml -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim
+symbolically linking /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/models/ackermann_car.xml -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/models
+error: [Errno 2] No such file or directory: '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/models/bicycle_car.xml'

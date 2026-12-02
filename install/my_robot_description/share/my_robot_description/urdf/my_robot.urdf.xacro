@@ -1,0 +1,144 @@
+<?xml version="1.0"?>
+<!--
+  4-wheel car with front steering - URDF version of fab_sim/models/ackermann_car.xml
+
+  NOTE - no colon-space in comments here, because display.launch.xml parses the URDF as YAML.
+
+  MuJoCo -> URDF translation notes
+    * MuJoCo box sizes are HALF-extents; URDF boxes use FULL extents (x2).
+    * MuJoCo cylinder size = (radius, half-length); URDF = radius + FULL length.
+    * URDF cylinders point along z, so the wheels are rolled -pi/2 to point along +y
+      (same as zaxis="0 1 0" in MuJoCo).
+    * The MuJoCo <freejoint> is not here; base_footprint is the root. Later, the sim
+      should publish odom -> base_footprint over TF to place the car in the world.
+    * Actuators and sensors are not part of URDF.
+
+  Frames
+    base_footprint  on the ground, directly under the centre of the car
+    base_link       axle height (0.035 m) = the MuJoCo "car" body origin
+                    (halfway between the axles; the rear axle is at x = -0.08)
+-->
+<robot name="my_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Dimensions (metres, kg), taken from ackermann_car.xml -->
+  <xacro:property name="wheel_radius" value="0.035"/>
+  <xacro:property name="wheel_width"  value="0.02"/>
+  <xacro:property name="wheel_mass"   value="0.05"/>
+  <xacro:property name="track_width"  value="0.20"/>  <!-- left-right wheel centre distance -->
+  <xacro:property name="wheelbase"    value="0.16"/>  <!-- front axle to rear axle -->
+  <xacro:property name="max_steer"    value="0.5"/>   <!-- per-wheel steering limit, rad -->
+
+  <xacro:property name="chassis_x" value="0.24"/>
+  <xacro:property name="chassis_y" value="0.14"/>
+  <xacro:property name="chassis_z" value="0.03"/>
+  <xacro:property name="chassis_mass" value="0.5"/>
+
+  <!-- Colours (same rgba as the MuJoCo materials) -->
+  <material name="body_blue"><color rgba="0.15 0.45 0.85 1"/></material>
+  <material name="wheel_black"><color rgba="0.1 0.1 0.1 1"/></material>
+  <material name="nose_yellow"><color rgba="1 0.8 0.1 1"/></material>
+  <material name="stripe_white"><color rgba="0.95 0.95 0.95 1"/></material>
+
+  <!-- ===================== Base ===================== -->
+  <link name="base_footprint"/>
+
+  <joint name="base_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 ${wheel_radius}" rpy="0 0 0"/>
+  </joint>
+
+  <link name="base_link">
+    <!-- Chassis -->
+    <visual>
+      <origin xyz="0 0 0.02" rpy="0 0 0"/>
+      <geometry><box size="${chassis_x} ${chassis_y} ${chassis_z}"/></geometry>
+      <material name="body_blue"/>
+    </visual>
+    <!-- Nose marker on the front (+x) -->
+    <visual>
+      <origin xyz="0.11 0 0.041" rpy="0 0 0"/>
+      <geometry><box size="0.03 0.06 0.012"/></geometry>
+      <material name="nose_yellow"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.02" rpy="0 0 0"/>
+      <geometry><box size="${chassis_x} ${chassis_y} ${chassis_z}"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.02" rpy="0 0 0"/>
+      <mass value="${chassis_mass}"/>
+      <inertia ixx="${chassis_mass/12*(chassis_y*chassis_y + chassis_z*chassis_z)}" ixy="0" ixz="0"
+               iyy="${chassis_mass/12*(chassis_x*chassis_x + chassis_z*chassis_z)}" iyz="0"
+               izz="${chassis_mass/12*(chassis_x*chassis_x + chassis_y*chassis_y)}"/>
+    </inertial>
+  </link>
+
+  <!-- ===================== Wheels ===================== -->
+  <!-- The wheel link and its spin joint. parent = the link it hangs from,
+       xyz = where the spin joint sits on that parent.
+       side = 1 for left (+y), -1 for right. -->
+  <xacro:macro name="wheel" params="prefix parent xyz side">
+    <link name="${prefix}_wheel_link">
+      <visual>
+        <origin xyz="0 0 0" rpy="${-pi/2} 0 0"/>
+        <geometry><cylinder radius="${wheel_radius}" length="${wheel_width}"/></geometry>
+        <material name="wheel_black"/>
+      </visual>
+      <!-- White stripe on the outer face (visual only), so you can see the wheel spin in RViz -->
+      <visual>
+        <origin xyz="0 ${side*(wheel_width/2 + 0.0005)} 0" rpy="0 0 0"/>
+        <geometry><box size="${wheel_radius*1.8} 0.001 0.006"/></geometry>
+        <material name="stripe_white"/>
+      </visual>
+      <collision>
+        <origin xyz="0 0 0" rpy="${-pi/2} 0 0"/>
+        <geometry><cylinder radius="${wheel_radius}" length="${wheel_width}"/></geometry>
+      </collision>
+      <inertial>
+        <origin xyz="0 0 0" rpy="${-pi/2} 0 0"/>
+        <mass value="${wheel_mass}"/>
+        <inertia ixx="${wheel_mass/12*(3*wheel_radius*wheel_radius + wheel_width*wheel_width)}" ixy="0" ixz="0"
+                 iyy="${wheel_mass/12*(3*wheel_radius*wheel_radius + wheel_width*wheel_width)}" iyz="0"
+                 izz="${wheel_mass/2*wheel_radius*wheel_radius}"/>
+      </inertial>
+    </link>
+
+    <!-- Same name as the MuJoCo hinge joint, axis 0 1 0 -->
+    <joint name="${prefix}_wheel_joint" type="continuous">
+      <parent link="${parent}"/>
+      <child link="${prefix}_wheel_link"/>
+      <origin xyz="${xyz}" rpy="0 0 0"/>
+      <axis xyz="0 1 0"/>
+    </joint>
+  </xacro:macro>
+
+  <!-- Front wheel = steering knuckle (vertical revolute joint) + free-rolling wheel.
+       Same names as the MuJoCo steer joints. -->
+  <xacro:macro name="steered_wheel" params="prefix side">
+    <link name="${prefix}_steer_link">
+      <inertial>
+        <mass value="0.01"/>
+        <inertia ixx="1e-6" ixy="0" ixz="0" iyy="1e-6" iyz="0" izz="1e-6"/>
+      </inertial>
+    </link>
+
+    <joint name="${prefix}_steer_joint" type="revolute">
+      <parent link="base_link"/>
+      <child link="${prefix}_steer_link"/>
+      <origin xyz="${wheelbase/2} ${side*track_width/2} 0" rpy="0 0 0"/>
+      <axis xyz="0 0 1"/>
+      <limit lower="${-max_steer}" upper="${max_steer}" effort="0.5" velocity="5.0"/>
+    </joint>
+
+    <xacro:wheel prefix="${prefix}" parent="${prefix}_steer_link" xyz="0 0 0" side="${side}"/>
+  </xacro:macro>
+
+  <xacro:steered_wheel prefix="front_left"  side="1"/>
+  <xacro:steered_wheel prefix="front_right" side="-1"/>
+
+  <!-- Rear wheels are driven and do not steer -->
+  <xacro:wheel prefix="rear_left"  parent="base_link" xyz="${-wheelbase/2} ${track_width/2} 0"  side="1"/>
+  <xacro:wheel prefix="rear_right" parent="base_link" xyz="${-wheelbase/2} ${-track_width/2} 0" side="-1"/>
+
+</robot>

@@ -1,0 +1,209 @@
+[0.656s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.658s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=['arena_camera_node', 'xsens_mti_ros2_driver', 'ouster_sensor_msgs', 'ouster_ros', 'launcher'], packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7ded31420520>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7ded315914b0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7ded315914b0>>, mixin_verb=('build',))
+[1.173s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.174s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.175s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.176s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.176s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.178s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.180s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws'
+[1.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.189s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.190s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.192s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.193s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.258s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.261s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.262s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.267s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.269s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.272s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.280s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.282s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.287s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.301s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.303s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.306s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.314s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.315s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.317s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.323s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.324s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.328s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.329s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.332s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.333s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.338s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.340s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.342s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.343s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.345s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/fab_sim) by extensions ['ignore', 'ignore_ament_install']
+[1.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/fab_sim) by extension 'ignore'
+[1.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/fab_sim) by extension 'ignore_ament_install'
+[1.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/fab_sim) by extensions ['colcon_pkg']
+[1.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/fab_sim) by extension 'colcon_pkg'
+[1.369s] Level 1:colcon.colcon_core.package_identification:_identify(src/fab_sim) by extensions ['colcon_meta']
+[1.370s] Level 1:colcon.colcon_core.package_identification:_identify(src/fab_sim) by extension 'colcon_meta'
+[1.375s] Level 1:colcon.colcon_core.package_identification:_identify(src/fab_sim) by extensions ['ros']
+[1.376s] Level 1:colcon.colcon_core.package_identification:_identify(src/fab_sim) by extension 'ros'
+[1.423s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fab_sim' with type 'ros.ament_python' and name 'fab_sim'
+[1.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extensions ['ignore', 'ignore_ament_install']
+[1.434s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'ignore'
+[1.437s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'ignore_ament_install'
+[1.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extensions ['colcon_pkg']
+[1.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'colcon_pkg'
+[1.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extensions ['colcon_meta']
+[1.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'colcon_meta'
+[1.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extensions ['ros']
+[1.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'ros'
+[1.540s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_description' with type 'ros.ament_cmake' and name 'my_robot_description'
+[1.549s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.553s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.554s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.559s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.563s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.726s] WARNING:colcon.colcon_core.package_discovery:ignoring unknown package 'arena_camera_node' in --packages-ignore
+[1.728s] WARNING:colcon.colcon_core.package_discovery:ignoring unknown package 'xsens_mti_ros2_driver' in --packages-ignore
+[1.729s] WARNING:colcon.colcon_core.package_discovery:ignoring unknown package 'ouster_sensor_msgs' in --packages-ignore
+[1.731s] WARNING:colcon.colcon_core.package_discovery:ignoring unknown package 'ouster_ros' in --packages-ignore
+[1.733s] WARNING:colcon.colcon_core.package_discovery:ignoring unknown package 'launcher' in --packages-ignore
+[1.735s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.737s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.002s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install
+[2.003s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 6 installed packages in /home/mcmeny/eye2steering_ws/install
+[2.084s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /mnt/c/Users/minua/ros2_ws_hand/install
+[2.250s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /mnt/c/Users/minua/ros2_zhaw/install
+[2.291s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/mcmeny/ros2_control_ws/install
+[2.320s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 475 installed packages in /opt/ros/humble
+[2.324s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.620s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'my_robot_description' is in: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description, /home/mcmeny/eye2steering_ws/install/my_robot_description, /mnt/c/Users/minua/ros2_zhaw/install/my_robot_description, /home/mcmeny/ros2_control_ws/install/my_robot_description
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding my_robot_description
+
+This may be promoted to an error in a future release of colcon-override-check.
+[2.624s] Level 5:colcon.colcon_core.verb:set package 'fab_sim' build argument 'cmake_args' from command line to 'None'
+[2.625s] Level 5:colcon.colcon_core.verb:set package 'fab_sim' build argument 'cmake_target' from command line to 'None'
+[2.627s] Level 5:colcon.colcon_core.verb:set package 'fab_sim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.628s] Level 5:colcon.colcon_core.verb:set package 'fab_sim' build argument 'cmake_clean_cache' from command line to 'False'
+[2.629s] Level 5:colcon.colcon_core.verb:set package 'fab_sim' build argument 'cmake_clean_first' from command line to 'False'
+[2.630s] Level 5:colcon.colcon_core.verb:set package 'fab_sim' build argument 'cmake_force_configure' from command line to 'False'
+[2.631s] Level 5:colcon.colcon_core.verb:set package 'fab_sim' build argument 'ament_cmake_args' from command line to 'None'
+[2.633s] Level 5:colcon.colcon_core.verb:set package 'fab_sim' build argument 'catkin_cmake_args' from command line to 'None'
+[2.636s] Level 5:colcon.colcon_core.verb:set package 'fab_sim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.638s] DEBUG:colcon.colcon_core.verb:Building package 'fab_sim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim', 'merge_install': False, 'path': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim', 'symlink_install': False, 'test_result_base': None}
+[2.639s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_args' from command line to 'None'
+[2.640s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_target' from command line to 'None'
+[2.642s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.643s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[2.645s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[2.647s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[2.654s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[2.658s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[2.663s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.667s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/my_robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description', 'merge_install': False, 'path': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/my_robot_description', 'symlink_install': False, 'test_result_base': None}
+[2.669s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.672s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.675s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim' with build type 'ament_python'
+[2.678s] Level 1:colcon.colcon_core.shell:create_environment_hook('fab_sim', 'ament_prefix_path')
+[2.709s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.717s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/hook/ament_prefix_path.ps1'
+[2.800s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/hook/ament_prefix_path.dsv'
+[2.829s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/hook/ament_prefix_path.sh'
+[2.867s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.869s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.294s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/my_robot_description' with build type 'ament_cmake'
+[3.296s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/my_robot_description'
+[3.298s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.299s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.740s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim'
+[4.742s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.742s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.282s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/my_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim:/home/mcmeny/eye2steering_ws/install/walker_vr:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco:/opt/ros/humble /usr/bin/cmake --build /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/my_robot_description -- -j16 -l16
+[5.615s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/my_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim:/home/mcmeny/eye2steering_ws/install/walker_vr:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco:/opt/ros/humble /usr/bin/cmake --build /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/my_robot_description -- -j16 -l16
+[5.686s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/my_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim:/home/mcmeny/eye2steering_ws/install/walker_vr:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco:/opt/ros/humble /usr/bin/cmake --install /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/my_robot_description
+[7.082s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_description)
+[7.088s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/my_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim:/home/mcmeny/eye2steering_ws/install/walker_vr:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco:/opt/ros/humble /usr/bin/cmake --install /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/my_robot_description
+[7.096s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description' for CMake module files
+[7.246s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description' for CMake config files
+[7.380s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_description', 'cmake_prefix_path')
+[7.382s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.ps1'
+[7.445s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.dsv'
+[7.512s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.sh'
+[7.561s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/bin'
+[7.567s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/lib/pkgconfig/my_robot_description.pc'
+[7.570s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/lib/python3.10/site-packages'
+[7.573s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/bin'
+[7.575s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/package.ps1'
+[7.643s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/package.dsv'
+[7.665s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/package.sh'
+[7.724s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/package.bash'
+[7.768s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/package.zsh'
+[7.820s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/colcon-core/packages/my_robot_description)
+[7.904s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_description)
+[7.905s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description' for CMake module files
+[8.131s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description' for CMake config files
+[8.340s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_description', 'cmake_prefix_path')
+[8.343s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.ps1'
+[8.384s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.dsv'
+[8.418s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.sh'
+[8.459s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/bin'
+[8.463s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/lib/pkgconfig/my_robot_description.pc'
+[8.469s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/lib/python3.10/site-packages'
+[8.472s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/bin'
+[8.475s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/package.ps1'
+[8.505s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/package.dsv'
+[8.582s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/package.sh'
+[8.607s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/package.bash'
+[8.633s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/my_robot_description/package.zsh'
+[8.661s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description/share/colcon-core/packages/my_robot_description)
+[8.755s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim': PYTHONPATH=/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fab_sim build --build-base /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/build install --record /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/install.log --single-version-externally-managed install_data
+[11.836s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim' for CMake module files
+[11.844s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim' returned '0': PYTHONPATH=/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fab_sim build --build-base /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/build install --record /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_sim/install.log --single-version-externally-managed install_data
+[12.006s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim' for CMake config files
+[12.182s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib'
+[12.192s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/bin'
+[12.196s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/pkgconfig/fab_sim.pc'
+[12.200s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages'
+[12.211s] Level 1:colcon.colcon_core.shell:create_environment_hook('fab_sim', 'pythonpath')
+[12.213s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/hook/pythonpath.ps1'
+[12.305s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/hook/pythonpath.dsv'
+[12.363s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/hook/pythonpath.sh'
+[12.430s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/bin'
+[12.435s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fab_sim)
+[12.437s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/package.ps1'
+[12.536s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/package.dsv'
+[12.590s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/package.sh'
+[12.658s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/package.bash'
+[12.717s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/fab_sim/package.zsh'
+[12.764s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/share/colcon-core/packages/fab_sim)
+[12.785s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[12.787s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[12.789s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[12.790s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[13.043s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[13.044s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[13.045s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[13.047s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[13.049s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[13.051s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[13.054s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/local_setup.ps1'
+[13.108s] INFO:colcon.colcon_core.shell:Creating prefix util module '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/_local_setup_util_ps1.py'
+[13.147s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/setup.ps1'
+[13.302s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/local_setup.sh'
+[13.338s] INFO:colcon.colcon_core.shell:Creating prefix util module '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/_local_setup_util_sh.py'
+[13.377s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/setup.sh'
+[13.559s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/local_setup.bash'
+[13.601s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/setup.bash'
+[13.754s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/local_setup.zsh'
+[13.786s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/setup.zsh'

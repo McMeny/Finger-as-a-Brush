@@ -1,0 +1,31 @@
+running egg_info
+creating ../../../build/fab_sim/fab_sim.egg-info
+writing ../../../build/fab_sim/fab_sim.egg-info/PKG-INFO
+writing dependency_links to ../../../build/fab_sim/fab_sim.egg-info/dependency_links.txt
+writing entry points to ../../../build/fab_sim/fab_sim.egg-info/entry_points.txt
+writing requirements to ../../../build/fab_sim/fab_sim.egg-info/requires.txt
+writing top-level names to ../../../build/fab_sim/fab_sim.egg-info/top_level.txt
+writing manifest file '../../../build/fab_sim/fab_sim.egg-info/SOURCES.txt'
+reading manifest file '../../../build/fab_sim/fab_sim.egg-info/SOURCES.txt'
+writing manifest file '../../../build/fab_sim/fab_sim.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/fab_sim/build
+creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/fab_sim/build/lib
+creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/fab_sim/build/lib/fab_sim
+copying fab_sim/__init__.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/fab_sim/build/lib/fab_sim
+running install
+running install_lib
+creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/fab_sim/lib/python3.10/site-packages/fab_sim
+copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/fab_sim/build/lib/fab_sim/__init__.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/fab_sim/lib/python3.10/site-packages/fab_sim
+byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/fab_sim/lib/python3.10/site-packages/fab_sim/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/fab_sim/share/ament_index
+creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/fab_sim/share/ament_index/resource_index
+creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/fab_sim/share/ament_index/resource_index/packages
+copying resource/fab_sim -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/fab_sim/share/ament_index/resource_index/packages
+copying package.xml -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/fab_sim/share/fab_sim
+running install_egg_info
+Copying ../../../build/fab_sim/fab_sim.egg-info to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/fab_sim/lib/python3.10/site-packages/fab_sim-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/fab_sim/install.log'

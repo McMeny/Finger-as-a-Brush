@@ -1,0 +1,331 @@
+[0.000000] (-) TimerEvent: {}
+[0.002184] (fab_sim) JobQueued: {'identifier': 'fab_sim', 'dependencies': OrderedDict()}
+[0.003964] (my_robot_description) JobQueued: {'identifier': 'my_robot_description', 'dependencies': OrderedDict()}
+[0.005265] (fab_sim) JobStarted: {'identifier': 'fab_sim'}
+[0.095844] (-) TimerEvent: {}
+[0.198332] (-) TimerEvent: {}
+[0.299810] (-) TimerEvent: {}
+[0.403331] (-) TimerEvent: {}
+[0.505143] (-) TimerEvent: {}
+[0.559494] (my_robot_description) JobStarted: {'identifier': 'my_robot_description'}
+[0.605304] (-) TimerEvent: {}
+[0.706832] (-) TimerEvent: {}
+[0.810731] (-) TimerEvent: {}
+[0.912332] (-) TimerEvent: {}
+[1.014074] (-) TimerEvent: {}
+[1.116011] (-) TimerEvent: {}
+[1.220417] (-) TimerEvent: {}
+[1.322054] (-) TimerEvent: {}
+[1.423550] (-) TimerEvent: {}
+[1.448104] (my_robot_description) JobProgress: {'identifier': 'my_robot_description', 'progress': 'cmake'}
+[1.506417] (my_robot_description) Command: {'cmd': ['/usr/bin/cmake', '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/my_robot_description', '-DCMAKE_INSTALL_PREFIX=/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description'], 'cwd': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/my_robot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mcmeny'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/mcmeny/eye2steering_ws/install/walker_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mcmeny'), ('CYCLONEDDS_URI', '<CycloneDDS><Domain><Discovery><ParticipantIndex>auto</ParticipantIndex><MaxAutoParticipantIndex>120</MaxAutoParticipantIndex></Discovery></Domain></CycloneDDS>'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/mcmeny/eye2steering_ws/install:/mnt/c/Users/minua/ros2_ws_hand/install:/mnt/c/Users/minua/ros2_zhaw/install:/home/mcmeny/ros2_control_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mcmeny'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/405822_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('EUFS_MASTER', '/home/mcmeny/utfr_dv/src/utfr_sim'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/mcmeny/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/QuickTime/QTSystem/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/MATLAB/R2025a/runtime/win64:/mnt/c/Program Files/MATLAB/R2025a/bin:/mnt/c/Program Files/WSL/:/mnt/c/Users/minua/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/minua/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/minua/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/minua/AppData/Local/GitHubDesktop/bin:/mnt/c/ProgramData/Microsoft/Windows/Start Menu/Programs/Git:/mnt/c/Users/minua/OneDrive/Documents/GitHub/pymavlink-master:/mnt/c/Users/minua/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Python 3.12:/mnt/c/Users/minua/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Python 3.11:/mnt/c/Users/minua/pymavlink:/mnt/c/Users/minua/AppData/Local/Programs/Microsoft VS Code/Microsoft VS Code/bin:/mnt/c/Users/minua/.dotnet/tools:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.3/bin:/mnt/c/Users/minua/AppData/Local/sw2robot/bin:/mnt/c/msys64/mingw64/bin:/mnt/c/Users/minua/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts:/mnt/c/Users/minua/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand:/mnt/c/Users/minua/AppData/Local/Programs/Microsoft VS Code/Microsoft VS Code/bin/copilot-shim:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/mcmeny/eye2steering_ws/install/walker_vr:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy:/home/mcmeny/eye2steering_ws/install/walker_interfaces:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco:/home/mcmeny/eye2steering_ws/install/my_robot_description:/home/mcmeny/eye2steering_ws/install/my_robot_bringup:/mnt/c/Users/minua/ros2_ws_hand/install/finger_assem_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_description:/mnt/c/Users/minua/ros2_zhaw/install/complete_assem_v3_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_description:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/my_robot_description'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/mcmeny/eye2steering_ws/install/walker_vr/lib/python3.10/site-packages:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy/lib/python3.10/site-packages:/home/mcmeny/eye2steering_ws/install/walker_interfaces/local/lib/python3.10/dist-packages:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/mcmeny/eye2steering_ws/install/walker_interfaces:/home/mcmeny/eye2steering_ws/install/my_robot_description:/home/mcmeny/eye2steering_ws/install/my_robot_bringup:/mnt/c/Users/minua/ros2_ws_hand/install/finger_assem_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_description:/mnt/c/Users/minua/ros2_zhaw/install/complete_assem_v3_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_description:/home/mcmeny/eye2steering_ws/install/walker_vr:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[1.539619] (-) TimerEvent: {}
+[1.641051] (-) TimerEvent: {}
+[1.742795] (-) TimerEvent: {}
+[1.843594] (-) TimerEvent: {}
+[1.945228] (-) TimerEvent: {}
+[2.047239] (-) TimerEvent: {}
+[2.149744] (-) TimerEvent: {}
+[2.251993] (-) TimerEvent: {}
+[2.355379] (-) TimerEvent: {}
+[2.457159] (-) TimerEvent: {}
+[2.558430] (-) TimerEvent: {}
+[2.660912] (-) TimerEvent: {}
+[2.764460] (-) TimerEvent: {}
+[2.866254] (-) TimerEvent: {}
+[2.968293] (-) TimerEvent: {}
+[3.035302] (my_robot_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[3.068474] (-) TimerEvent: {}
+[3.170812] (-) TimerEvent: {}
+[3.272218] (-) TimerEvent: {}
+[3.374115] (-) TimerEvent: {}
+[3.476374] (-) TimerEvent: {}
+[3.578748] (-) TimerEvent: {}
+[3.680119] (-) TimerEvent: {}
+[3.782045] (-) TimerEvent: {}
+[3.841985] (fab_sim) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../build/fab_sim', 'build', '--build-base', '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/fab_sim/build', 'install', '--record', '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/fab_sim/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'mcmeny', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/mcmeny/eye2steering_ws/install/walker_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/mcmeny', 'CYCLONEDDS_URI': '<CycloneDDS><Domain><Discovery><ParticipantIndex>auto</ParticipantIndex><MaxAutoParticipantIndex>120</MaxAutoParticipantIndex></Discovery></Domain></CycloneDDS>', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/mcmeny/eye2steering_ws/install:/mnt/c/Users/minua/ros2_ws_hand/install:/mnt/c/Users/minua/ros2_zhaw/install:/home/mcmeny/ros2_control_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'mcmeny', 'NAME': 'MSI', 'WSL_INTEROP': '/run/WSL/405822_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', 'EUFS_MASTER': '/home/mcmeny/utfr_dv/src/utfr_sim', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '1', 'PATH': '/home/mcmeny/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/QuickTime/QTSystem/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/MATLAB/R2025a/runtime/win64:/mnt/c/Program Files/MATLAB/R2025a/bin:/mnt/c/Program Files/WSL/:/mnt/c/Users/minua/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/minua/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/minua/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/minua/AppData/Local/GitHubDesktop/bin:/mnt/c/ProgramData/Microsoft/Windows/Start Menu/Programs/Git:/mnt/c/Users/minua/OneDrive/Documents/GitHub/pymavlink-master:/mnt/c/Users/minua/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Python 3.12:/mnt/c/Users/minua/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Python 3.11:/mnt/c/Users/minua/pymavlink:/mnt/c/Users/minua/AppData/Local/Programs/Microsoft VS Code/Microsoft VS Code/bin:/mnt/c/Users/minua/.dotnet/tools:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.3/bin:/mnt/c/Users/minua/AppData/Local/sw2robot/bin:/mnt/c/msys64/mingw64/bin:/mnt/c/Users/minua/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts:/mnt/c/Users/minua/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand:/mnt/c/Users/minua/AppData/Local/Programs/Microsoft VS Code/Microsoft VS Code/bin/copilot-shim:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/mcmeny/eye2steering_ws/install/walker_vr:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy:/home/mcmeny/eye2steering_ws/install/walker_interfaces:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco:/home/mcmeny/eye2steering_ws/install/my_robot_description:/home/mcmeny/eye2steering_ws/install/my_robot_bringup:/mnt/c/Users/minua/ros2_ws_hand/install/finger_assem_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_description:/mnt/c/Users/minua/ros2_zhaw/install/complete_assem_v3_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_description:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/fab_sim', 'TURTLEBOT3_MODEL': 'waffle', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/fab_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/fab_sim/lib/python3.10/site-packages:/home/mcmeny/eye2steering_ws/install/walker_vr/lib/python3.10/site-packages:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy/lib/python3.10/site-packages:/home/mcmeny/eye2steering_ws/install/walker_interfaces/local/lib/python3.10/dist-packages:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/mcmeny/eye2steering_ws/install/walker_interfaces:/home/mcmeny/eye2steering_ws/install/my_robot_description:/home/mcmeny/eye2steering_ws/install/my_robot_bringup:/mnt/c/Users/minua/ros2_ws_hand/install/finger_assem_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_description:/mnt/c/Users/minua/ros2_zhaw/install/complete_assem_v3_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_description', 'WSLENV': ''}, 'shell': False}
+[3.882168] (-) TimerEvent: {}
+[3.984190] (-) TimerEvent: {}
+[4.086312] (-) TimerEvent: {}
+[4.188220] (-) TimerEvent: {}
+[4.290022] (-) TimerEvent: {}
+[4.391590] (-) TimerEvent: {}
+[4.493498] (-) TimerEvent: {}
+[4.595748] (-) TimerEvent: {}
+[4.697908] (-) TimerEvent: {}
+[4.799953] (-) TimerEvent: {}
+[4.901294] (-) TimerEvent: {}
+[5.002762] (-) TimerEvent: {}
+[5.104597] (-) TimerEvent: {}
+[5.207098] (-) TimerEvent: {}
+[5.311100] (-) TimerEvent: {}
+[5.413658] (-) TimerEvent: {}
+[5.518815] (-) TimerEvent: {}
+[5.522785] (my_robot_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[5.556229] (fab_sim) StdoutLine: {'line': b'running egg_info\n'}
+[5.568956] (fab_sim) StdoutLine: {'line': b'writing ../../../build/fab_sim/fab_sim.egg-info/PKG-INFO\n'}
+[5.608472] (fab_sim) StdoutLine: {'line': b'writing dependency_links to ../../../build/fab_sim/fab_sim.egg-info/dependency_links.txt\n'}
+[5.626883] (-) TimerEvent: {}
+[5.659736] (fab_sim) StdoutLine: {'line': b'writing entry points to ../../../build/fab_sim/fab_sim.egg-info/entry_points.txt\n'}
+[5.683283] (fab_sim) StdoutLine: {'line': b'writing requirements to ../../../build/fab_sim/fab_sim.egg-info/requires.txt\n'}
+[5.699927] (fab_sim) StdoutLine: {'line': b'writing top-level names to ../../../build/fab_sim/fab_sim.egg-info/top_level.txt\n'}
+[5.727044] (-) TimerEvent: {}
+[5.831688] (-) TimerEvent: {}
+[5.840831] (fab_sim) StdoutLine: {'line': b"reading manifest file '../../../build/fab_sim/fab_sim.egg-info/SOURCES.txt'\n"}
+[5.932071] (-) TimerEvent: {}
+[6.023527] (fab_sim) StdoutLine: {'line': b"writing manifest file '../../../build/fab_sim/fab_sim.egg-info/SOURCES.txt'\n"}
+[6.034058] (-) TimerEvent: {}
+[6.039686] (fab_sim) StdoutLine: {'line': b'running build\n'}
+[6.053781] (fab_sim) StdoutLine: {'line': b'running build_py\n'}
+[6.096235] (fab_sim) StdoutLine: {'line': b'running install\n'}
+[6.103230] (fab_sim) StdoutLine: {'line': b'running install_lib\n'}
+[6.134180] (-) TimerEvent: {}
+[6.226715] (fab_sim) StdoutLine: {'line': b'running install_data\n'}
+[6.234361] (-) TimerEvent: {}
+[6.337427] (-) TimerEvent: {}
+[6.365702] (fab_sim) StdoutLine: {'line': b'running install_egg_info\n'}
+[6.401709] (fab_sim) StdoutLine: {'line': b"removing '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/fab_sim/lib/python3.10/site-packages/fab_sim-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[6.437573] (-) TimerEvent: {}
+[6.542274] (-) TimerEvent: {}
+[6.575313] (fab_sim) StdoutLine: {'line': b'Copying ../../../build/fab_sim/fab_sim.egg-info to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/fab_sim/lib/python3.10/site-packages/fab_sim-0.0.0-py3.10.egg-info\n'}
+[6.642414] (-) TimerEvent: {}
+[6.744315] (-) TimerEvent: {}
+[6.848337] (-) TimerEvent: {}
+[6.951374] (-) TimerEvent: {}
+[7.053904] (-) TimerEvent: {}
+[7.155216] (-) TimerEvent: {}
+[7.258221] (-) TimerEvent: {}
+[7.361947] (-) TimerEvent: {}
+[7.437819] (fab_sim) StdoutLine: {'line': b'running install_scripts\n'}
+[7.462104] (-) TimerEvent: {}
+[7.567492] (-) TimerEvent: {}
+[7.601688] (fab_sim) StdoutLine: {'line': b"writing list of installed files to '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/fab_sim/install.log'\n"}
+[7.642964] (fab_sim) CommandEnded: {'returncode': 0}
+[7.667608] (-) TimerEvent: {}
+[7.747019] (my_robot_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[7.767732] (-) TimerEvent: {}
+[7.872773] (-) TimerEvent: {}
+[7.974895] (-) TimerEvent: {}
+[8.076977] (-) TimerEvent: {}
+[8.179329] (-) TimerEvent: {}
+[8.286760] (-) TimerEvent: {}
+[8.391881] (-) TimerEvent: {}
+[8.498005] (-) TimerEvent: {}
+[8.601544] (-) TimerEvent: {}
+[8.708017] (-) TimerEvent: {}
+[8.813192] (-) TimerEvent: {}
+[8.853374] (fab_sim) JobEnded: {'identifier': 'fab_sim', 'rc': 0}
+[8.918624] (-) TimerEvent: {}
+[9.034275] (-) TimerEvent: {}
+[9.136306] (-) TimerEvent: {}
+[9.238205] (-) TimerEvent: {}
+[9.340055] (-) TimerEvent: {}
+[9.442608] (-) TimerEvent: {}
+[9.546270] (-) TimerEvent: {}
+[9.647663] (-) TimerEvent: {}
+[9.723937] (my_robot_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[9.747839] (-) TimerEvent: {}
+[9.772284] (my_robot_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[9.776743] (my_robot_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[9.781576] (my_robot_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[9.847986] (-) TimerEvent: {}
+[9.882981] (my_robot_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[9.948118] (-) TimerEvent: {}
+[10.049988] (-) TimerEvent: {}
+[10.155287] (-) TimerEvent: {}
+[10.259518] (-) TimerEvent: {}
+[10.361385] (-) TimerEvent: {}
+[10.462909] (-) TimerEvent: {}
+[10.564583] (-) TimerEvent: {}
+[10.666367] (-) TimerEvent: {}
+[10.768866] (-) TimerEvent: {}
+[10.872766] (-) TimerEvent: {}
+[10.975084] (-) TimerEvent: {}
+[11.076922] (-) TimerEvent: {}
+[11.178596] (-) TimerEvent: {}
+[11.280062] (-) TimerEvent: {}
+[11.318081] (my_robot_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[11.360629] (my_robot_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[11.367520] (my_robot_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[11.372305] (my_robot_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[11.380175] (-) TimerEvent: {}
+[11.481861] (-) TimerEvent: {}
+[11.583637] (-) TimerEvent: {}
+[11.685490] (-) TimerEvent: {}
+[11.786964] (-) TimerEvent: {}
+[11.888694] (-) TimerEvent: {}
+[11.923982] (my_robot_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[11.988806] (-) TimerEvent: {}
+[12.090463] (-) TimerEvent: {}
+[12.192376] (-) TimerEvent: {}
+[12.293984] (-) TimerEvent: {}
+[12.395759] (-) TimerEvent: {}
+[12.499506] (-) TimerEvent: {}
+[12.601243] (-) TimerEvent: {}
+[12.703010] (-) TimerEvent: {}
+[12.804572] (-) TimerEvent: {}
+[12.906800] (-) TimerEvent: {}
+[13.008523] (-) TimerEvent: {}
+[13.110242] (-) TimerEvent: {}
+[13.152995] (my_robot_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[13.210358] (-) TimerEvent: {}
+[13.315632] (-) TimerEvent: {}
+[13.420028] (-) TimerEvent: {}
+[13.522151] (-) TimerEvent: {}
+[13.623655] (-) TimerEvent: {}
+[13.725369] (-) TimerEvent: {}
+[13.826990] (-) TimerEvent: {}
+[13.928378] (-) TimerEvent: {}
+[14.030253] (-) TimerEvent: {}
+[14.132495] (-) TimerEvent: {}
+[14.234178] (-) TimerEvent: {}
+[14.336038] (-) TimerEvent: {}
+[14.437655] (-) TimerEvent: {}
+[14.539108] (-) TimerEvent: {}
+[14.640754] (-) TimerEvent: {}
+[14.742363] (-) TimerEvent: {}
+[14.844284] (-) TimerEvent: {}
+[14.946632] (-) TimerEvent: {}
+[15.048233] (-) TimerEvent: {}
+[15.150050] (-) TimerEvent: {}
+[15.251669] (-) TimerEvent: {}
+[15.353748] (-) TimerEvent: {}
+[15.455548] (-) TimerEvent: {}
+[15.557058] (-) TimerEvent: {}
+[15.659178] (-) TimerEvent: {}
+[15.760678] (-) TimerEvent: {}
+[15.862519] (-) TimerEvent: {}
+[15.964019] (-) TimerEvent: {}
+[16.066013] (-) TimerEvent: {}
+[16.167408] (-) TimerEvent: {}
+[16.271047] (-) TimerEvent: {}
+[16.372560] (-) TimerEvent: {}
+[16.474586] (-) TimerEvent: {}
+[16.576270] (-) TimerEvent: {}
+[16.677942] (-) TimerEvent: {}
+[16.779983] (-) TimerEvent: {}
+[16.881518] (-) TimerEvent: {}
+[16.986108] (-) TimerEvent: {}
+[17.087618] (-) TimerEvent: {}
+[17.189723] (-) TimerEvent: {}
+[17.291436] (-) TimerEvent: {}
+[17.393066] (-) TimerEvent: {}
+[17.494522] (-) TimerEvent: {}
+[17.596167] (-) TimerEvent: {}
+[17.697735] (-) TimerEvent: {}
+[17.799946] (-) TimerEvent: {}
+[17.901632] (-) TimerEvent: {}
+[18.003428] (-) TimerEvent: {}
+[18.105305] (-) TimerEvent: {}
+[18.206979] (-) TimerEvent: {}
+[18.320731] (-) TimerEvent: {}
+[18.422154] (-) TimerEvent: {}
+[18.523778] (-) TimerEvent: {}
+[18.625306] (-) TimerEvent: {}
+[18.726920] (-) TimerEvent: {}
+[18.829789] (-) TimerEvent: {}
+[18.931566] (-) TimerEvent: {}
+[19.033253] (-) TimerEvent: {}
+[19.134835] (-) TimerEvent: {}
+[19.236399] (-) TimerEvent: {}
+[19.337972] (-) TimerEvent: {}
+[19.439668] (-) TimerEvent: {}
+[19.541931] (-) TimerEvent: {}
+[19.644435] (-) TimerEvent: {}
+[19.746191] (-) TimerEvent: {}
+[19.847775] (-) TimerEvent: {}
+[19.950029] (-) TimerEvent: {}
+[20.052082] (-) TimerEvent: {}
+[20.153798] (-) TimerEvent: {}
+[20.261120] (-) TimerEvent: {}
+[20.363760] (-) TimerEvent: {}
+[20.468057] (-) TimerEvent: {}
+[20.569854] (-) TimerEvent: {}
+[20.601695] (my_robot_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[20.670011] (-) TimerEvent: {}
+[20.771800] (-) TimerEvent: {}
+[20.873321] (-) TimerEvent: {}
+[20.974636] (-) TimerEvent: {}
+[21.078385] (-) TimerEvent: {}
+[21.181358] (-) TimerEvent: {}
+[21.255776] (my_robot_description) StdoutLine: {'line': b'-- Generating done\n'}
+[21.281486] (-) TimerEvent: {}
+[21.383399] (-) TimerEvent: {}
+[21.484943] (-) TimerEvent: {}
+[21.589339] (-) TimerEvent: {}
+[21.692591] (-) TimerEvent: {}
+[21.772178] (my_robot_description) StdoutLine: {'line': b'-- Build files have been written to: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/my_robot_description\n'}
+[21.777281] (my_robot_description) CommandEnded: {'returncode': 0}
+[21.786738] (my_robot_description) JobProgress: {'identifier': 'my_robot_description', 'progress': 'build'}
+[21.792706] (-) TimerEvent: {}
+[21.796328] (my_robot_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/my_robot_description', '--', '-j16', '-l16'], 'cwd': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/my_robot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mcmeny'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/mcmeny/eye2steering_ws/install/walker_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mcmeny'), ('CYCLONEDDS_URI', '<CycloneDDS><Domain><Discovery><ParticipantIndex>auto</ParticipantIndex><MaxAutoParticipantIndex>120</MaxAutoParticipantIndex></Discovery></Domain></CycloneDDS>'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/mcmeny/eye2steering_ws/install:/mnt/c/Users/minua/ros2_ws_hand/install:/mnt/c/Users/minua/ros2_zhaw/install:/home/mcmeny/ros2_control_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mcmeny'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/405822_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('EUFS_MASTER', '/home/mcmeny/utfr_dv/src/utfr_sim'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/mcmeny/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/QuickTime/QTSystem/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/MATLAB/R2025a/runtime/win64:/mnt/c/Program Files/MATLAB/R2025a/bin:/mnt/c/Program Files/WSL/:/mnt/c/Users/minua/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/minua/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/minua/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/minua/AppData/Local/GitHubDesktop/bin:/mnt/c/ProgramData/Microsoft/Windows/Start Menu/Programs/Git:/mnt/c/Users/minua/OneDrive/Documents/GitHub/pymavlink-master:/mnt/c/Users/minua/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Python 3.12:/mnt/c/Users/minua/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Python 3.11:/mnt/c/Users/minua/pymavlink:/mnt/c/Users/minua/AppData/Local/Programs/Microsoft VS Code/Microsoft VS Code/bin:/mnt/c/Users/minua/.dotnet/tools:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.3/bin:/mnt/c/Users/minua/AppData/Local/sw2robot/bin:/mnt/c/msys64/mingw64/bin:/mnt/c/Users/minua/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts:/mnt/c/Users/minua/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand:/mnt/c/Users/minua/AppData/Local/Programs/Microsoft VS Code/Microsoft VS Code/bin/copilot-shim:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/mcmeny/eye2steering_ws/install/walker_vr:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy:/home/mcmeny/eye2steering_ws/install/walker_interfaces:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco:/home/mcmeny/eye2steering_ws/install/my_robot_description:/home/mcmeny/eye2steering_ws/install/my_robot_bringup:/mnt/c/Users/minua/ros2_ws_hand/install/finger_assem_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_description:/mnt/c/Users/minua/ros2_zhaw/install/complete_assem_v3_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_description:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/my_robot_description'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/mcmeny/eye2steering_ws/install/walker_vr/lib/python3.10/site-packages:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy/lib/python3.10/site-packages:/home/mcmeny/eye2steering_ws/install/walker_interfaces/local/lib/python3.10/dist-packages:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/mcmeny/eye2steering_ws/install/walker_interfaces:/home/mcmeny/eye2steering_ws/install/my_robot_description:/home/mcmeny/eye2steering_ws/install/my_robot_bringup:/mnt/c/Users/minua/ros2_ws_hand/install/finger_assem_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_description:/mnt/c/Users/minua/ros2_zhaw/install/complete_assem_v3_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_description:/home/mcmeny/eye2steering_ws/install/walker_vr:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[21.892835] (-) TimerEvent: {}
+[21.934339] (my_robot_description) CommandEnded: {'returncode': 0}
+[21.973093] (my_robot_description) JobProgress: {'identifier': 'my_robot_description', 'progress': 'install'}
+[21.987478] (my_robot_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/my_robot_description'], 'cwd': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/my_robot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mcmeny'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/mcmeny/eye2steering_ws/install/walker_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mcmeny'), ('CYCLONEDDS_URI', '<CycloneDDS><Domain><Discovery><ParticipantIndex>auto</ParticipantIndex><MaxAutoParticipantIndex>120</MaxAutoParticipantIndex></Discovery></Domain></CycloneDDS>'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/mcmeny/eye2steering_ws/install:/mnt/c/Users/minua/ros2_ws_hand/install:/mnt/c/Users/minua/ros2_zhaw/install:/home/mcmeny/ros2_control_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mcmeny'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/405822_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('EUFS_MASTER', '/home/mcmeny/utfr_dv/src/utfr_sim'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/mcmeny/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/QuickTime/QTSystem/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/MATLAB/R2025a/runtime/win64:/mnt/c/Program Files/MATLAB/R2025a/bin:/mnt/c/Program Files/WSL/:/mnt/c/Users/minua/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/minua/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/minua/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/minua/AppData/Local/GitHubDesktop/bin:/mnt/c/ProgramData/Microsoft/Windows/Start Menu/Programs/Git:/mnt/c/Users/minua/OneDrive/Documents/GitHub/pymavlink-master:/mnt/c/Users/minua/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Python 3.12:/mnt/c/Users/minua/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Python 3.11:/mnt/c/Users/minua/pymavlink:/mnt/c/Users/minua/AppData/Local/Programs/Microsoft VS Code/Microsoft VS Code/bin:/mnt/c/Users/minua/.dotnet/tools:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.3/bin:/mnt/c/Users/minua/AppData/Local/sw2robot/bin:/mnt/c/msys64/mingw64/bin:/mnt/c/Users/minua/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts:/mnt/c/Users/minua/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand:/mnt/c/Users/minua/AppData/Local/Programs/Microsoft VS Code/Microsoft VS Code/bin/copilot-shim:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/mcmeny/eye2steering_ws/install/walker_vr:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy:/home/mcmeny/eye2steering_ws/install/walker_interfaces:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco:/home/mcmeny/eye2steering_ws/install/my_robot_description:/home/mcmeny/eye2steering_ws/install/my_robot_bringup:/mnt/c/Users/minua/ros2_ws_hand/install/finger_assem_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_description:/mnt/c/Users/minua/ros2_zhaw/install/complete_assem_v3_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_description:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/build/my_robot_description'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/mcmeny/eye2steering_ws/install/walker_vr/lib/python3.10/site-packages:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy/lib/python3.10/site-packages:/home/mcmeny/eye2steering_ws/install/walker_interfaces/local/lib/python3.10/dist-packages:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/mcmeny/eye2steering_ws/install/walker_interfaces:/home/mcmeny/eye2steering_ws/install/my_robot_description:/home/mcmeny/eye2steering_ws/install/my_robot_bringup:/mnt/c/Users/minua/ros2_ws_hand/install/finger_assem_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_description:/mnt/c/Users/minua/ros2_zhaw/install/complete_assem_v3_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_description:/home/mcmeny/eye2steering_ws/install/walker_vr:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[21.992931] (-) TimerEvent: {}
+[21.997946] (my_robot_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[22.009425] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description//urdf\n'}
+[22.061843] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description//urdf/my_robot.urdf.xacro\n'}
+[22.093045] (-) TimerEvent: {}
+[22.194621] (-) TimerEvent: {}
+[22.196036] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description//launch\n'}
+[22.289553] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description//launch/display.launch.xml\n'}
+[22.294882] (-) TimerEvent: {}
+[22.396346] (-) TimerEvent: {}
+[22.409435] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description//rviz\n'}
+[22.463076] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description//rviz/urdf_config.rviz\n'}
+[22.496461] (-) TimerEvent: {}
+[22.597976] (-) TimerEvent: {}
+[22.627093] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/ament_index/resource_index/package_run_dependencies/my_robot_description\n'}
+[22.698141] (-) TimerEvent: {}
+[22.800088] (-) TimerEvent: {}
+[22.803143] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/ament_index/resource_index/parent_prefix_path/my_robot_description\n'}
+[22.900260] (-) TimerEvent: {}
+[22.966025] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description/environment/ament_prefix_path.sh\n'}
+[23.000475] (-) TimerEvent: {}
+[23.094093] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description/environment/ament_prefix_path.dsv\n'}
+[23.100559] (-) TimerEvent: {}
+[23.195240] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description/environment/path.sh\n'}
+[23.200651] (-) TimerEvent: {}
+[23.296176] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description/environment/path.dsv\n'}
+[23.300781] (-) TimerEvent: {}
+[23.402738] (-) TimerEvent: {}
+[23.436394] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description/local_setup.bash\n'}
+[23.502859] (-) TimerEvent: {}
+[23.572495] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description/local_setup.sh\n'}
+[23.602978] (-) TimerEvent: {}
+[23.705267] (-) TimerEvent: {}
+[23.767106] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description/local_setup.zsh\n'}
+[23.805478] (-) TimerEvent: {}
+[23.885810] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description/local_setup.dsv\n'}
+[23.905604] (-) TimerEvent: {}
+[23.985699] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description/package.dsv\n'}
+[24.005725] (-) TimerEvent: {}
+[24.107250] (-) TimerEvent: {}
+[24.161109] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/ament_index/resource_index/packages/my_robot_description\n'}
+[24.207387] (-) TimerEvent: {}
+[24.308936] (-) TimerEvent: {}
+[24.319753] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description/cmake/my_robot_descriptionConfig.cmake\n'}
+[24.409066] (-) TimerEvent: {}
+[24.510568] (-) TimerEvent: {}
+[24.526724] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description/cmake/my_robot_descriptionConfig-version.cmake\n'}
+[24.610686] (-) TimerEvent: {}
+[24.673377] (my_robot_description) StdoutLine: {'line': b'-- Installing: /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install/my_robot_description/share/my_robot_description/package.xml\n'}
+[24.710804] (-) TimerEvent: {}
+[24.791470] (my_robot_description) CommandEnded: {'returncode': 0}
+[24.810920] (-) TimerEvent: {}
+[24.912566] (-) TimerEvent: {}
+[25.014182] (-) TimerEvent: {}
+[25.115716] (-) TimerEvent: {}
+[25.220968] (-) TimerEvent: {}
+[25.324371] (-) TimerEvent: {}
+[25.427973] (-) TimerEvent: {}
+[25.529697] (-) TimerEvent: {}
+[25.631146] (-) TimerEvent: {}
+[25.733191] (-) TimerEvent: {}
+[25.834712] (-) TimerEvent: {}
+[25.936520] (-) TimerEvent: {}
+[26.038249] (-) TimerEvent: {}
+[26.067164] (my_robot_description) JobEnded: {'identifier': 'my_robot_description', 'rc': 0}
+[26.087353] (-) EventReactorShutdown: {}

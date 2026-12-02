@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+../../../build/fab_sim/fab_sim.egg-info/PKG-INFO
+../../../build/fab_sim/fab_sim.egg-info/SOURCES.txt
+../../../build/fab_sim/fab_sim.egg-info/dependency_links.txt
+../../../build/fab_sim/fab_sim.egg-info/entry_points.txt
+../../../build/fab_sim/fab_sim.egg-info/requires.txt
+../../../build/fab_sim/fab_sim.egg-info/top_level.txt
+../../../build/fab_sim/fab_sim.egg-info/zip-safe
+fab_sim/__init__.py
+resource/fab_sim
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

@@ -1,0 +1,160 @@
+<!--
+  4-wheel car with front steering (Ackermann layout) for MuJoCo
+  -------------------------------------------------------------
+  Front wheels steer and roll freely. Rear wheels are driven through an
+  "open differential": one motor sets the average rear wheel speed, and the
+  left/right wheels are free to turn at different speeds in a corner.
+
+  Car dimensions:
+    wheelbase      0.16 m   (front axle to rear axle)
+    track width    0.20 m   (left-to-right distance between wheel centres)
+    wheel radius   0.035 m
+    steering limit each front wheel is limited to +/-0.5 rad (about 29 deg)
+
+  Commanding the car (3 actuators):
+    data.ctrl[0] = forward speed of the rear axle, in m/s     (range -1 .. 1)
+    data.ctrl[1] = front LEFT  steering angle, in rad          (+ = turn left)
+    data.ctrl[2] = front RIGHT steering angle, in rad          (+ = turn left)
+
+  Reading the car's state:
+    rear_axle_pos  framepos  (x, y, z) of the rear-axle centre
+    car_pos        framepos  (x, y, z) of the chassis centre
+    car_quat       framequat (w, x, y, z) orientation quaternion
+    car_vel        velocimeter, in the car's own frame; [0] = forward speed (m/s)
+    car_gyro       gyro, in the car's own frame; [2] = yaw rate (rad/s)
+    *_steer_angle  actual steering angles (rad)
+    rear_*_wheel_speed  rear wheel speeds (rad/s)
+
+  The car faces +x. Joint names match my_robot_description/urdf/my_robot.urdf.xacro.
+-->
+<mujoco model="ackermann_car">
+  <compiler angle="radian"/>
+  <!-- implicitfast keeps the stiff actuators on the light wheels stable -->
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast"/>
+
+  <visual>
+    <global offwidth="1280" offheight="720"/>
+    <headlight ambient="0.4 0.4 0.4" diffuse="0.6 0.6 0.6"/>
+  </visual>
+
+  <asset>
+    <texture name="grid" type="2d" builtin="checker" width="512" height="512"
+             rgb1="0.85 0.85 0.85" rgb2="0.75 0.75 0.75"/>
+    <material name="floor_mat" texture="grid" texrepeat="10 10" reflectance="0.05"/>
+    <material name="body_mat"  rgba="0.15 0.45 0.85 1"/>
+    <material name="wheel_mat" rgba="0.1 0.1 0.1 1"/>
+  </asset>
+
+  <default>
+    <default class="wheel">
+      <joint type="hinge" axis="0 1 0" damping="0.001"/>
+      <geom type="cylinder" size="0.035 0.01" zaxis="0 1 0" material="wheel_mat"
+            mass="0.05" friction="1.5 0.005 0.0001"/>
+    </default>
+    <default class="steer">
+      <joint type="hinge" axis="0 0 1" range="-0.5 0.5" limited="true"
+             damping="0.01" armature="0.0001"/>
+    </default>
+  </default>
+
+  <worldbody>
+    <light pos="0 0 3" dir="0 0 -1" diffuse="0.8 0.8 0.8"/>
+
+    <!-- 5 m x 5 m floor (collision plane is infinite; only the drawing is 5 m) -->
+    <geom name="floor" type="plane" size="2.5 2.5 0.1" material="floor_mat"
+          friction="1 0.005 0.0001"/>
+
+    <!-- The car. Body origin sits at wheel-axle height, halfway between the axles. -->
+    <body name="car" pos="0 0 0.035">
+      <freejoint name="car_free"/>
+
+      <!-- Chassis -->
+      <geom name="chassis" type="box" size="0.12 0.07 0.015" pos="0 0 0.02"
+            material="body_mat" mass="0.5"/>
+      <!-- Small marker on the front so you can see which way it faces -->
+      <geom name="nose" type="box" size="0.015 0.03 0.006" pos="0.11 0 0.041"
+            rgba="1 0.8 0.1 1" mass="0.001" contype="0" conaffinity="0"/>
+
+      <!-- Reference points for tracking -->
+      <site name="car_center" pos="0 0 0" size="0.01" rgba="1 0 0 1"/>
+      <site name="rear_axle"  pos="-0.08 0 0" size="0.01" rgba="0 0 1 1"/>
+      <site name="car_front"  pos="0.12 0 0" size="0.008" rgba="0 1 0 1"/>
+
+      <!-- Front wheels: steering knuckle (vertical hinge) carrying a free-rolling wheel -->
+      <body name="front_left_steer" pos="0.08 0.10 0">
+        <joint name="front_left_steer_joint" class="steer"/>
+        <inertial pos="0 0 0" mass="0.01" diaginertia="1e-6 1e-6 1e-6"/>
+        <body name="front_left_wheel">
+          <joint name="front_left_wheel_joint" class="wheel"/>
+          <geom name="front_left_wheel_geom" class="wheel"/>
+        </body>
+      </body>
+      <body name="front_right_steer" pos="0.08 -0.10 0">
+        <joint name="front_right_steer_joint" class="steer"/>
+        <inertial pos="0 0 0" mass="0.01" diaginertia="1e-6 1e-6 1e-6"/>
+        <body name="front_right_wheel">
+          <joint name="front_right_wheel_joint" class="wheel"/>
+          <geom name="front_right_wheel_geom" class="wheel"/>
+        </body>
+      </body>
+
+      <!-- Rear wheels: driven, no steering -->
+      <body name="rear_left_wheel" pos="-0.08 0.10 0">
+        <joint name="rear_left_wheel_joint" class="wheel"/>
+        <geom name="rear_left_wheel_geom" class="wheel"/>
+      </body>
+      <body name="rear_right_wheel" pos="-0.08 -0.10 0">
+        <joint name="rear_right_wheel_joint" class="wheel"/>
+        <geom name="rear_right_wheel_geom" class="wheel"/>
+      </body>
+    </body>
+  </worldbody>
+
+  <!-- Front wheels are grandchildren of the chassis, so MuJoCo would let them
+       collide with it when steered. Turn those contacts off. -->
+  <contact>
+    <exclude body1="car" body2="front_left_wheel"/>
+    <exclude body1="car" body2="front_right_wheel"/>
+  </contact>
+
+  <!-- Open differential: tendon "length rate" = r * (average rear wheel speed)
+       = forward speed of the rear axle in m/s. -->
+  <tendon>
+    <fixed name="rear_drive">
+      <joint joint="rear_left_wheel_joint"  coef="0.0175"/>
+      <joint joint="rear_right_wheel_joint" coef="0.0175"/>
+    </fixed>
+  </tendon>
+
+  <actuator>
+    <!-- ctrl[0]: rear-axle speed in m/s -->
+    <velocity name="drive" tendon="rear_drive" kv="400"
+              ctrlrange="-1 1" forcerange="-57 57"/>
+    <!-- ctrl[1], ctrl[2]: steering angles in rad -->
+    <position name="front_left_steer"  joint="front_left_steer_joint"
+              kp="2" dampratio="1" ctrlrange="-0.5 0.5" forcerange="-0.5 0.5"/>
+    <position name="front_right_steer" joint="front_right_steer_joint"
+              kp="2" dampratio="1" ctrlrange="-0.5 0.5" forcerange="-0.5 0.5"/>
+  </actuator>
+
+  <sensor>
+    <!-- Ground-truth pose -->
+    <framepos  name="rear_axle_pos" objtype="site" objname="rear_axle"/>
+    <framepos  name="car_pos"       objtype="site" objname="car_center"/>
+    <framequat name="car_quat"      objtype="site" objname="car_center"/>
+
+    <!-- Body-frame motion (for speed PID / checking the bicycle model) -->
+    <velocimeter name="car_vel"  site="rear_axle"/>
+    <gyro        name="car_gyro" site="car_center"/>
+
+    <!-- Steering angles -->
+    <jointpos name="front_left_steer_angle"  joint="front_left_steer_joint"/>
+    <jointpos name="front_right_steer_angle" joint="front_right_steer_joint"/>
+
+    <!-- Rear wheel "encoders" -->
+    <jointpos name="rear_left_wheel_angle"  joint="rear_left_wheel_joint"/>
+    <jointpos name="rear_right_wheel_angle" joint="rear_right_wheel_joint"/>
+    <jointvel name="rear_left_wheel_speed"  joint="rear_left_wheel_joint"/>
+    <jointvel name="rear_right_wheel_speed" joint="rear_right_wheel_joint"/>
+  </sensor>
+</mujoco>
