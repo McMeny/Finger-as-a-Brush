@@ -1,0 +1,45 @@
+[3.094s] Invoking command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_brush': AMENT_PREFIX_PATH=/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim:${AMENT_PREFIX_PATH} PYTHONPATH=/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fab_brush build --build-base /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build install --record /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/install.log --single-version-externally-managed install_data
+[4.526s] running egg_info
+[4.535s] creating ../../build/fab_brush/fab_brush.egg-info
+[4.544s] writing ../../build/fab_brush/fab_brush.egg-info/PKG-INFO
+[4.564s] writing dependency_links to ../../build/fab_brush/fab_brush.egg-info/dependency_links.txt
+[4.575s] writing entry points to ../../build/fab_brush/fab_brush.egg-info/entry_points.txt
+[4.587s] writing requirements to ../../build/fab_brush/fab_brush.egg-info/requires.txt
+[4.594s] writing top-level names to ../../build/fab_brush/fab_brush.egg-info/top_level.txt
+[4.606s] writing manifest file '../../build/fab_brush/fab_brush.egg-info/SOURCES.txt'
+[4.646s] reading manifest file '../../build/fab_brush/fab_brush.egg-info/SOURCES.txt'
+[4.727s] writing manifest file '../../build/fab_brush/fab_brush.egg-info/SOURCES.txt'
+[4.735s] running build
+[4.740s] running build_py
+[4.751s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build
+[4.755s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib
+[4.759s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush
+[4.774s] copying fab_brush/brush_node.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush
+[4.809s] copying fab_brush/drive_drawn_path.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush
+[4.855s] copying fab_brush/path_builder.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush
+[4.902s] copying fab_brush/__init__.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush
+[4.930s] running install
+[4.935s] running install_lib
+[4.970s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush
+[4.985s] copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush/brush_node.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush
+[5.013s] copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush/drive_drawn_path.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush
+[5.093s] copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush/path_builder.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush
+[5.174s] copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush/__init__.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush
+[5.212s] byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush/brush_node.py to brush_node.cpython-310.pyc
+[5.267s] byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush/drive_drawn_path.py to drive_drawn_path.cpython-310.pyc
+[5.356s] byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush/path_builder.py to path_builder.cpython-310.pyc
+[5.460s] byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush/__init__.py to __init__.cpython-310.pyc
+[5.502s] running install_data
+[5.518s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/share/ament_index
+[5.526s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/share/ament_index/resource_index
+[5.533s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/share/ament_index/resource_index/packages
+[5.558s] copying resource/fab_brush -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/share/ament_index/resource_index/packages
+[5.581s] copying package.xml -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/share/fab_brush
+[5.593s] running install_egg_info
+[5.616s] Copying ../../build/fab_brush/fab_brush.egg-info to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush-0.0.0-py3.10.egg-info
+[5.880s] running install_scripts
+[6.033s] Installing brush_node script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/fab_brush
+[6.057s] Installing drive_drawn_path script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/fab_brush
+[6.086s] Installing path_builder script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/fab_brush
+[6.114s] writing list of installed files to '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/install.log'
+[6.135s] Invoked command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_brush' returned '0': AMENT_PREFIX_PATH=/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim:${AMENT_PREFIX_PATH} PYTHONPATH=/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fab_brush build --build-base /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build install --record /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/install.log --single-version-externally-managed install_data

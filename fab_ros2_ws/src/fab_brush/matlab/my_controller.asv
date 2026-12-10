@@ -1,0 +1,97 @@
+function [steer, speed, mem, drive] = my_controller(s, info, mem)
+% MY_CONTROLLER  Your controller for the MuJoCo car. Called every control step.
+%
+% Inputs
+%   s     car state now:  s.x, s.y   rear-axle position (m)
+%                         s.theta    heading (rad, 0 = +x, anticlockwise positive)
+%                         s.v        forward speed (m/s)
+%                         s.t        sim time (s),  s.k  step number (0, 1, 2, ...)
+%   info  the run:        info.path       N x 2 waypoints [x y] (m) in driving order
+%                         info.closed     true for a loop track, false for an open path
+%                         info.speed      target speed from fab_settings (m/s)
+%                         info.ctrl_dt    time between calls (s)
+%                         info.wheelbase  0.16 m,  info.max_steer  0.5 rad
+%   mem   your memory between calls: an empty struct on the first call, then
+%         whatever you returned last time (use it for integrators, indices, ...)
+%
+% Outputs
+%   steer  front-wheel steering angle (rad), + = turn left. The car limits it to +/-0.5.
+%   speed  target speed (m/s). The sim's own PID turns it into motor torque.
+%   mem    the memory to hand back next call
+%
+% The example below is the same pure pursuit as the Python controller.
+% Replace it with your own design.
+
+% Pure Pursuit Controller starts here
+
+% constants
+Kdd = 0.25;
+min_ld = 0.2;
+max_ld = 0.3;
+L = info.wheelbase;
+maxSteer = info.max_steer;
+path = info.path;
+N = size(path, 1);
+Ld = clip(Kdd * s.v, min_ld, max_ld);
+
+% create object once and reuse after from here. However, may not be needed
+% as you can get actual car info from s.x, s.y, s.theta
+% tells us: is there no target_id stored yet? Then start at the first
+% waypoint
+
+if ~isfield(mem, 'target_id')
+    mem.target_id = 1;
+end
+
+tx = path(end, 1);
+ty = path(end, 2);
+
+for i = mem.target_id:N
+    dx = path(i, 1) - s.x;
+    dy = path(i, 2) - s.y;
+    dist = hypot(dx, dy);
+
+    if dist >= Ld
+        mem.target_id = i;
+        tx = path(i, 1);
+        ty = path(i, 2);
+        break
+    end
+end
+
+alpha = atan2(ty - s.y, tx - s.x) - s.theta;
+alpha = atan2(sin(alpha), cos(alpha));
+
+pre_delta = atan((2 * L * sin(alpha)) / Ld);
+delta = clip(pre_delta, -maxSteer, maxSteer);
+
+steer = delta;
+speed = info.speed;
+
+% speed control code
+
+if ~isfield(mem, 'int_sig')
+    mem.int_sig = 0;
+    mem.prev_error = [];
+end
+
+Kp = 3.0;
+Ki = 5.0;
+Kd = 0;
+
+e = info.speed - s.v;
+prop_sig = e * Kp;
+
+int_sig = mem.int_sig + e;
+integral_part = Ki * int_sig;
+
+if mem.prev_error == None
+    derivative_part = 0.0;
+else
+    derivative_part = Kd * (e - mem.prev_error);
+mem.prev_error = e;
+
+u_output = prop_sig + integral_
+
+
+end

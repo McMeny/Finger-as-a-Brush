@@ -1,0 +1,29 @@
+running egg_info
+writing ../../build/fab_brush/fab_brush.egg-info/PKG-INFO
+writing dependency_links to ../../build/fab_brush/fab_brush.egg-info/dependency_links.txt
+writing entry points to ../../build/fab_brush/fab_brush.egg-info/entry_points.txt
+writing requirements to ../../build/fab_brush/fab_brush.egg-info/requires.txt
+writing top-level names to ../../build/fab_brush/fab_brush.egg-info/top_level.txt
+reading manifest file '../../build/fab_brush/fab_brush.egg-info/SOURCES.txt'
+writing manifest file '../../build/fab_brush/fab_brush.egg-info/SOURCES.txt'
+running build
+running build_py
+copying fab_brush/drive_track.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush
+copying fab_brush/user_controllers.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush
+running install
+running install_lib
+copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush/drive_track.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush
+copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush/user_controllers.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush
+byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush/drive_track.py to drive_track.cpython-310.pyc
+byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush/user_controllers.py to user_controllers.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/fab_brush/fab_brush.egg-info to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush-0.0.0-py3.10.egg-info
+running install_scripts
+Installing brush_node script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/fab_brush
+Installing drive_drawn_path script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/fab_brush
+Installing drive_track script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/fab_brush
+Installing path_builder script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/fab_brush
+Installing track script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/fab_brush
+writing list of installed files to '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/install.log'

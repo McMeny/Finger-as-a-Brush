@@ -1,0 +1,6 @@
+source;share/fab_brush/hook/pythonpath.ps1
+source;share/fab_brush/hook/pythonpath.dsv
+source;share/fab_brush/hook/pythonpath.sh
+source;share/fab_brush/hook/ament_prefix_path.ps1
+source;share/fab_brush/hook/ament_prefix_path.dsv
+source;share/fab_brush/hook/ament_prefix_path.sh

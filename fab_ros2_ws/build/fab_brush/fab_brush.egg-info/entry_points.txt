@@ -1,0 +1,6 @@
+[console_scripts]
+brush_node = fab_brush.brush_node:main
+drive_drawn_path = fab_brush.drive_drawn_path:main
+drive_track = fab_brush.drive_track:main
+path_builder = fab_brush.path_builder:main
+

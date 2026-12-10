@@ -1,0 +1,159 @@
+[0.000000] (-) TimerEvent: {}
+[0.000947] (-) JobUnselected: {'identifier': 'fab_sim'}
+[0.002364] (-) JobUnselected: {'identifier': 'my_robot_description'}
+[0.003719] (fab_brush) JobQueued: {'identifier': 'fab_brush', 'dependencies': OrderedDict([('fab_sim', '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim')])}
+[0.004497] (fab_brush) JobStarted: {'identifier': 'fab_brush'}
+[0.098521] (-) TimerEvent: {}
+[0.204151] (-) TimerEvent: {}
+[0.305203] (-) TimerEvent: {}
+[0.406754] (-) TimerEvent: {}
+[0.511216] (-) TimerEvent: {}
+[0.612337] (-) TimerEvent: {}
+[0.714577] (-) TimerEvent: {}
+[0.816101] (-) TimerEvent: {}
+[0.917909] (-) TimerEvent: {}
+[1.019637] (-) TimerEvent: {}
+[1.121357] (-) TimerEvent: {}
+[1.225377] (-) TimerEvent: {}
+[1.327176] (-) TimerEvent: {}
+[1.428206] (-) TimerEvent: {}
+[1.530422] (-) TimerEvent: {}
+[1.631768] (-) TimerEvent: {}
+[1.733845] (-) TimerEvent: {}
+[1.835261] (-) TimerEvent: {}
+[1.937031] (-) TimerEvent: {}
+[2.039119] (-) TimerEvent: {}
+[2.140623] (-) TimerEvent: {}
+[2.242417] (-) TimerEvent: {}
+[2.344998] (-) TimerEvent: {}
+[2.446435] (-) TimerEvent: {}
+[2.548549] (-) TimerEvent: {}
+[2.650175] (-) TimerEvent: {}
+[2.751988] (-) TimerEvent: {}
+[2.853352] (-) TimerEvent: {}
+[2.955877] (-) TimerEvent: {}
+[3.058156] (-) TimerEvent: {}
+[3.160041] (-) TimerEvent: {}
+[3.261383] (-) TimerEvent: {}
+[3.363007] (-) TimerEvent: {}
+[3.465083] (-) TimerEvent: {}
+[3.566875] (-) TimerEvent: {}
+[3.668389] (-) TimerEvent: {}
+[3.770612] (-) TimerEvent: {}
+[3.872765] (-) TimerEvent: {}
+[3.974482] (-) TimerEvent: {}
+[4.075924] (-) TimerEvent: {}
+[4.177219] (-) TimerEvent: {}
+[4.279739] (-) TimerEvent: {}
+[4.381309] (-) TimerEvent: {}
+[4.483086] (-) TimerEvent: {}
+[4.584908] (-) TimerEvent: {}
+[4.686455] (-) TimerEvent: {}
+[4.787887] (-) TimerEvent: {}
+[4.890298] (-) TimerEvent: {}
+[4.992334] (-) TimerEvent: {}
+[5.095801] (-) TimerEvent: {}
+[5.196998] (-) TimerEvent: {}
+[5.298525] (-) TimerEvent: {}
+[5.400675] (-) TimerEvent: {}
+[5.502363] (-) TimerEvent: {}
+[5.609852] (-) TimerEvent: {}
+[5.712470] (-) TimerEvent: {}
+[5.814411] (-) TimerEvent: {}
+[5.915620] (-) TimerEvent: {}
+[6.017226] (-) TimerEvent: {}
+[6.119469] (-) TimerEvent: {}
+[6.221796] (-) TimerEvent: {}
+[6.323259] (-) TimerEvent: {}
+[6.333492] (fab_brush) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/fab_brush', 'build', '--build-base', '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build', 'install', '--record', '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_brush', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'mcmeny', 'GIT_ASKPASS': '/home/mcmeny/.vscode-server/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/mcmeny/utfr_dv/install/utfr_rviz_plugins/lib:/home/mcmeny/utfr_dv/install/mapping/lib:/home/mcmeny/utfr_dv/install/utfr_common/lib:/home/mcmeny/utfr_dv/install/eufs_plugins/lib:/home/mcmeny/utfr_dv/install/utfr_msgs/lib:/home/mcmeny/utfr_dv/install/pylon_ros2_camera_interfaces/lib:/home/mcmeny/utfr_dv/install/ouster_ros/lib:/home/mcmeny/utfr_dv/install/ouster_sensor_msgs/lib:/home/mcmeny/utfr_dv/install/eufs_rviz_plugins/lib:/home/mcmeny/utfr_dv/install/eufs_models/lib:/home/mcmeny/utfr_dv/install/eufs_msgs/lib:/home/mcmeny/eye2steering_ws/install/walker_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/mcmeny', 'CYCLONEDDS_URI': '<CycloneDDS><Domain><Discovery><ParticipantIndex>auto</ParticipantIndex><MaxAutoParticipantIndex>120</MaxAutoParticipantIndex></Discovery></Domain></CycloneDDS>', 'OLDPWD': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws', 'TERM_PROGRAM_VERSION': '1.149.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-cd01f695-8070-4797-91b8-cc2d1c02407a.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/mcmeny/.vscode-server/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/mcmeny/.vscode-server/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/mcmeny/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install:/home/mcmeny/utfr_dv/install:/home/mcmeny/eye2steering_ws/install:/mnt/c/Users/minua/ros2_ws_hand/install:/mnt/c/Users/minua/ros2_zhaw/install:/home/mcmeny/ros2_control_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'mcmeny', 'NAME': 'MSI', 'WSL_INTEROP': '/run/WSL/38044_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', 'EUFS_MASTER': '/home/mcmeny/utfr_dv/src/utfr_sim', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'CLAUDE_CODE_SSE_PORT': '19303', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '1', 'PATH': '/home/mcmeny/.vscode-server/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/bin/remote-cli:/home/mcmeny/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/QuickTime/QTSystem/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/MATLAB/R2025a/runtime/win64:/mnt/c/Program Files/MATLAB/R2025a/bin:/mnt/c/Program Files/WSL/:/mnt/c/Program Files/Tailscale/:/mnt/c/Users/minua/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/minua/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/minua/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/minua/AppData/Local/GitHubDesktop/bin:/mnt/c/ProgramData/Microsoft/Windows/Start Menu/Programs/Git:/mnt/c/Users/minua/OneDrive/Documents/GitHub/pymavlink-master:/mnt/c/Users/minua/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Python 3.12:/mnt/c/Users/minua/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Python 3.11:/mnt/c/Users/minua/pymavlink:/mnt/c/Users/minua/AppData/Local/Programs/Microsoft VS Code/Microsoft VS Code/bin:/mnt/c/Users/minua/.dotnet/tools:/mnt/c/Program Files/JetBrains/PyCharm 2024.1.3/bin:/mnt/c/Users/minua/AppData/Local/sw2robot/bin:/mnt/c/msys64/mingw64/bin:/snap/bin:/home/mcmeny/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/mcmeny/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/mcmeny/.vscode-server/bin/fd90a6deb021003d28f232fd2199a70348aa3d28/bin/copilot-shim', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/mcmeny/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-e4fc8204530fc9c2.txt', 'LANG': 'en_US.UTF-8', 'PYTHONSTARTUP': '/home/mcmeny/.vscode-server/data/User/workspaceStorage/b27a4e277df3265ae0bcfecc4b241e86/ms-python.python/pythonrc.py', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-5d8727fbdd.sock', 'TERM_PROGRAM': 'vscode', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush:/home/mcmeny/utfr_dv/install/visualization:/home/mcmeny/utfr_dv/install/utfr_sim_bridge:/home/mcmeny/utfr_dv/install/utfr_rviz_plugins:/home/mcmeny/utfr_dv/install/launcher_dev:/home/mcmeny/utfr_dv/install/planning:/home/mcmeny/utfr_dv/install/perception:/home/mcmeny/utfr_dv/install/mapping:/home/mcmeny/utfr_dv/install/fmu_bridge:/home/mcmeny/utfr_dv/install/example:/home/mcmeny/utfr_dv/install/controls:/home/mcmeny/utfr_dv/install/car_interface:/home/mcmeny/utfr_dv/install/utfr_common:/home/mcmeny/utfr_dv/install/eufs_plugins:/home/mcmeny/utfr_dv/install/utfr_msgs:/home/mcmeny/utfr_dv/install/pylon_ros2_camera_interfaces:/home/mcmeny/utfr_dv/install/ouster_ros:/home/mcmeny/utfr_dv/install/ouster_sensor_msgs:/home/mcmeny/utfr_dv/install/ntrip:/home/mcmeny/utfr_dv/install/eufs_launcher:/home/mcmeny/utfr_dv/install/eufs_tracks:/home/mcmeny/utfr_dv/install/eufs_sensors:/home/mcmeny/utfr_dv/install/eufs_rviz_plugins:/home/mcmeny/utfr_dv/install/eufs_rqt:/home/mcmeny/utfr_dv/install/eufs_racecar:/home/mcmeny/utfr_dv/install/eufs_models:/home/mcmeny/utfr_dv/install/eufs_msgs:/home/mcmeny/utfr_dv/install/basler_driver:/home/mcmeny/eye2steering_ws/install/walker_vr:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy:/home/mcmeny/eye2steering_ws/install/walker_interfaces:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco:/home/mcmeny/eye2steering_ws/install/my_robot_description:/home/mcmeny/eye2steering_ws/install/my_robot_bringup:/mnt/c/Users/minua/ros2_ws_hand/install/finger_assem_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_description:/mnt/c/Users/minua/ros2_zhaw/install/complete_assem_v3_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_description:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush', 'TURTLEBOT3_MODEL': 'waffle', 'COPILOT_DEBUG_NONCE': 'a18745b95d234dc83d6caf4f8bb14c82', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_sim/lib/python3.10/site-packages:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages:/home/mcmeny/utfr_dv/install/visualization/lib/python3.10/site-packages:/home/mcmeny/utfr_dv/install/perception/local/lib/python3.10/dist-packages:/home/mcmeny/utfr_dv/install/utfr_msgs/local/lib/python3.10/dist-packages:/home/mcmeny/utfr_dv/install/pylon_ros2_camera_interfaces/local/lib/python3.10/dist-packages:/home/mcmeny/utfr_dv/install/ouster_sensor_msgs/local/lib/python3.10/dist-packages:/home/mcmeny/utfr_dv/install/eufs_launcher/lib/python3.10/site-packages:/home/mcmeny/utfr_dv/install/eufs_tracks/lib/python3.10/site-packages:/home/mcmeny/utfr_dv/install/eufs_rqt/lib/python3.10/site-packages:/home/mcmeny/utfr_dv/install/eufs_racecar/lib/python3.10/site-packages:/home/mcmeny/utfr_dv/install/eufs_msgs/local/lib/python3.10/dist-packages:/home/mcmeny/utfr_dv/install/basler_driver/lib/python3.10/site-packages:/home/mcmeny/eye2steering_ws/install/walker_vr/lib/python3.10/site-packages:/home/mcmeny/eye2steering_ws/install/my_robot_autonomy/lib/python3.10/site-packages:/home/mcmeny/eye2steering_ws/install/walker_interfaces/local/lib/python3.10/dist-packages:/home/mcmeny/eye2steering_ws/install/my_robot_mujoco/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/my_robot_description:/home/mcmeny/utfr_dv/install/utfr_sim_bridge:/home/mcmeny/utfr_dv/install/utfr_rviz_plugins:/home/mcmeny/utfr_dv/install/launcher_dev:/home/mcmeny/utfr_dv/install/planning:/home/mcmeny/utfr_dv/install/perception:/home/mcmeny/utfr_dv/install/mapping:/home/mcmeny/utfr_dv/install/fmu_bridge:/home/mcmeny/utfr_dv/install/example:/home/mcmeny/utfr_dv/install/controls:/home/mcmeny/utfr_dv/install/car_interface:/home/mcmeny/utfr_dv/install/utfr_common:/home/mcmeny/utfr_dv/install/eufs_plugins:/home/mcmeny/utfr_dv/install/utfr_msgs:/home/mcmeny/utfr_dv/install/pylon_ros2_camera_interfaces:/home/mcmeny/utfr_dv/install/ouster_ros:/home/mcmeny/utfr_dv/install/ouster_sensor_msgs:/home/mcmeny/utfr_dv/install/ntrip:/home/mcmeny/utfr_dv/install/eufs_sensors:/home/mcmeny/utfr_dv/install/eufs_rviz_plugins:/home/mcmeny/utfr_dv/install/eufs_models:/home/mcmeny/utfr_dv/install/eufs_msgs:/home/mcmeny/eye2steering_ws/install/walker_interfaces:/home/mcmeny/eye2steering_ws/install/my_robot_description:/home/mcmeny/eye2steering_ws/install/my_robot_bringup:/mnt/c/Users/minua/ros2_ws_hand/install/finger_assem_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_description:/mnt/c/Users/minua/ros2_zhaw/install/complete_assem_v3_description:/mnt/c/Users/minua/ros2_zhaw/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_bringup:/home/mcmeny/ros2_control_ws/install/my_robot_description', 'WSLENV': 'VSCODE_WSL_EXT_LOCATION/up'}, 'shell': False}
+[6.423400] (-) TimerEvent: {}
+[6.524931] (-) TimerEvent: {}
+[6.626805] (-) TimerEvent: {}
+[6.728461] (-) TimerEvent: {}
+[6.830606] (-) TimerEvent: {}
+[6.933000] (-) TimerEvent: {}
+[7.034923] (-) TimerEvent: {}
+[7.137097] (-) TimerEvent: {}
+[7.242341] (-) TimerEvent: {}
+[7.344018] (-) TimerEvent: {}
+[7.446696] (-) TimerEvent: {}
+[7.547717] (-) TimerEvent: {}
+[7.649854] (-) TimerEvent: {}
+[7.751318] (-) TimerEvent: {}
+[7.852978] (-) TimerEvent: {}
+[7.954725] (-) TimerEvent: {}
+[8.056935] (-) TimerEvent: {}
+[8.158515] (-) TimerEvent: {}
+[8.260783] (-) TimerEvent: {}
+[8.362723] (-) TimerEvent: {}
+[8.464602] (-) TimerEvent: {}
+[8.566532] (-) TimerEvent: {}
+[8.668000] (-) TimerEvent: {}
+[8.715372] (fab_brush) StdoutLine: {'line': b'running egg_info\n'}
+[8.724796] (fab_brush) StdoutLine: {'line': b'writing ../../build/fab_brush/fab_brush.egg-info/PKG-INFO\n'}
+[8.746142] (fab_brush) StdoutLine: {'line': b'writing dependency_links to ../../build/fab_brush/fab_brush.egg-info/dependency_links.txt\n'}
+[8.768128] (-) TimerEvent: {}
+[8.773834] (fab_brush) StdoutLine: {'line': b'writing entry points to ../../build/fab_brush/fab_brush.egg-info/entry_points.txt\n'}
+[8.783289] (fab_brush) StdoutLine: {'line': b'writing requirements to ../../build/fab_brush/fab_brush.egg-info/requires.txt\n'}
+[8.791458] (fab_brush) StdoutLine: {'line': b'writing top-level names to ../../build/fab_brush/fab_brush.egg-info/top_level.txt\n'}
+[8.865729] (fab_brush) StdoutLine: {'line': b"reading manifest file '../../build/fab_brush/fab_brush.egg-info/SOURCES.txt'\n"}
+[8.873751] (-) TimerEvent: {}
+[8.975603] (-) TimerEvent: {}
+[8.978360] (fab_brush) StdoutLine: {'line': b"writing manifest file '../../build/fab_brush/fab_brush.egg-info/SOURCES.txt'\n"}
+[8.999793] (fab_brush) StdoutLine: {'line': b'running build\n'}
+[9.034407] (fab_brush) StdoutLine: {'line': b'running build_py\n'}
+[9.086662] (-) TimerEvent: {}
+[9.204837] (-) TimerEvent: {}
+[9.310681] (-) TimerEvent: {}
+[9.442089] (-) TimerEvent: {}
+[9.547961] (-) TimerEvent: {}
+[9.651269] (-) TimerEvent: {}
+[9.658432] (fab_brush) StdoutLine: {'line': b'copying fab_brush/drive_track.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush\n'}
+[9.751496] (-) TimerEvent: {}
+[9.791564] (fab_brush) StdoutLine: {'line': b'copying fab_brush/oval.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush\n'}
+[9.851613] (-) TimerEvent: {}
+[9.933777] (fab_brush) StdoutLine: {'line': b'running install\n'}
+[9.942557] (fab_brush) StdoutLine: {'line': b'running install_lib\n'}
+[9.951703] (-) TimerEvent: {}
+[10.054030] (-) TimerEvent: {}
+[10.132035] (fab_brush) StdoutLine: {'line': b'copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush/drive_track.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush\n'}
+[10.154150] (-) TimerEvent: {}
+[10.253668] (fab_brush) StdoutLine: {'line': b'copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/build/lib/fab_brush/oval.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush\n'}
+[10.261241] (-) TimerEvent: {}
+[10.362967] (-) TimerEvent: {}
+[10.464621] (-) TimerEvent: {}
+[10.566158] (-) TimerEvent: {}
+[10.577585] (fab_brush) StdoutLine: {'line': b'byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush/drive_track.py to drive_track.cpython-310.pyc\n'}
+[10.666311] (-) TimerEvent: {}
+[10.697628] (fab_brush) StdoutLine: {'line': b'byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush/oval.py to oval.cpython-310.pyc\n'}
+[10.766431] (-) TimerEvent: {}
+[10.869073] (-) TimerEvent: {}
+[10.902400] (fab_brush) StdoutLine: {'line': b'running install_data\n'}
+[10.969245] (-) TimerEvent: {}
+[10.974976] (fab_brush) StdoutLine: {'line': b'running install_egg_info\n'}
+[10.998129] (fab_brush) StdoutLine: {'line': b"removing '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[11.069384] (-) TimerEvent: {}
+[11.074044] (fab_brush) StdoutLine: {'line': b'Copying ../../build/fab_brush/fab_brush.egg-info to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/python3.10/site-packages/fab_brush-0.0.0-py3.10.egg-info\n'}
+[11.169578] (-) TimerEvent: {}
+[11.270483] (-) TimerEvent: {}
+[11.371882] (-) TimerEvent: {}
+[11.473611] (-) TimerEvent: {}
+[11.553709] (fab_brush) StdoutLine: {'line': b'running install_scripts\n'}
+[11.573728] (-) TimerEvent: {}
+[11.675871] (-) TimerEvent: {}
+[11.722619] (fab_brush) StdoutLine: {'line': b'Installing brush_node script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/fab_brush\n'}
+[11.751380] (fab_brush) StdoutLine: {'line': b'Installing drive_drawn_path script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/fab_brush\n'}
+[11.776060] (-) TimerEvent: {}
+[11.784069] (fab_brush) StdoutLine: {'line': b'Installing drive_track script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/fab_brush\n'}
+[11.809612] (fab_brush) StdoutLine: {'line': b'Installing path_builder script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/install/fab_brush/lib/fab_brush\n'}
+[11.843919] (fab_brush) StdoutLine: {'line': b"writing list of installed files to '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/build/fab_brush/install.log'\n"}
+[11.870494] (fab_brush) CommandEnded: {'returncode': 0}
+[11.876459] (-) TimerEvent: {}
+[11.977911] (-) TimerEvent: {}
+[12.080309] (-) TimerEvent: {}
+[12.183706] (-) TimerEvent: {}
+[12.285537] (-) TimerEvent: {}
+[12.388079] (-) TimerEvent: {}
+[12.489811] (-) TimerEvent: {}
+[12.555969] (fab_brush) JobEnded: {'identifier': 'fab_brush', 'rc': 0}
+[12.564709] (-) EventReactorShutdown: {}

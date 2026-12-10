@@ -1,0 +1,51 @@
+[7.472s] Invoking command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim': PYTHONPATH=/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/fab_sim build --build-base /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build install --record /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/install.log --single-version-externally-managed install_data
+[10.943s] running egg_info
+[10.954s] creating build/fab_sim/fab_sim.egg-info
+[10.965s] writing build/fab_sim/fab_sim.egg-info/PKG-INFO
+[10.997s] writing dependency_links to build/fab_sim/fab_sim.egg-info/dependency_links.txt
+[11.013s] writing entry points to build/fab_sim/fab_sim.egg-info/entry_points.txt
+[11.026s] writing requirements to build/fab_sim/fab_sim.egg-info/requires.txt
+[11.038s] writing top-level names to build/fab_sim/fab_sim.egg-info/top_level.txt
+[11.055s] writing manifest file 'build/fab_sim/fab_sim.egg-info/SOURCES.txt'
+[11.119s] reading manifest file 'build/fab_sim/fab_sim.egg-info/SOURCES.txt'
+[11.268s] writing manifest file 'build/fab_sim/fab_sim.egg-info/SOURCES.txt'
+[11.279s] running build
+[11.289s] running build_py
+[11.301s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build
+[11.307s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib
+[11.314s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib/fab_sim
+[11.333s] copying fab_sim/bicycle_model.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib/fab_sim
+[11.380s] copying fab_sim/oval_path.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib/fab_sim
+[11.422s] copying fab_sim/PID.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib/fab_sim
+[11.452s] copying fab_sim/pure_pursuit.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib/fab_sim
+[11.523s] copying fab_sim/reference_path.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib/fab_sim
+[11.561s] copying fab_sim/__init__.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib/fab_sim
+[11.578s] running install
+[11.584s] running install_lib
+[11.618s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim
+[11.636s] copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib/fab_sim/bicycle_model.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim
+[11.686s] copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib/fab_sim/oval_path.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim
+[11.764s] copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib/fab_sim/PID.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim
+[11.822s] copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib/fab_sim/pure_pursuit.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim
+[11.899s] copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib/fab_sim/reference_path.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim
+[11.972s] copying /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build/lib/fab_sim/__init__.py -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim
+[12.096s] byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim/bicycle_model.py to bicycle_model.cpython-310.pyc
+[12.166s] byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim/oval_path.py to oval_path.cpython-310.pyc
+[12.268s] byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim/PID.py to PID.cpython-310.pyc
+[12.352s] byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim/pure_pursuit.py to pure_pursuit.cpython-310.pyc
+[12.408s] byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim/reference_path.py to reference_path.cpython-310.pyc
+[12.484s] byte-compiling /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim/__init__.py to __init__.cpython-310.pyc
+[12.567s] running install_data
+[12.594s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/share/ament_index
+[12.605s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/share/ament_index/resource_index
+[12.614s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/share/ament_index/resource_index/packages
+[12.636s] copying resource/fab_sim -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/share/ament_index/resource_index/packages
+[12.668s] copying package.xml -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/share/fab_sim
+[12.702s] creating /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/share/fab_sim/models
+[12.720s] copying models/ackermann_car.xml -> /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/share/fab_sim/models
+[12.754s] running install_egg_info
+[12.796s] Copying build/fab_sim/fab_sim.egg-info to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages/fab_sim-0.0.0-py3.10.egg-info
+[13.250s] running install_scripts
+[13.478s] Installing reference_path script to /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/fab_sim
+[13.509s] writing list of installed files to '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/install.log'
+[13.536s] Invoked command in '/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim' returned '0': PYTHONPATH=/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/install/fab_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/fab_sim build --build-base /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/build install --record /mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/fab_ros2_ws/src/fab_sim/build/fab_sim/install.log --single-version-externally-managed install_data

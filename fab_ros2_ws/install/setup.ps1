@@ -27,7 +27,7 @@ _colcon_prefix_chain_powershell_source_script "/home/mcmeny/ros2_control_ws/inst
 _colcon_prefix_chain_powershell_source_script "/mnt/c/Users/minua/ros2_zhaw/install\local_setup.ps1"
 _colcon_prefix_chain_powershell_source_script "/mnt/c/Users/minua/ros2_ws_hand/install\local_setup.ps1"
 _colcon_prefix_chain_powershell_source_script "/home/mcmeny/eye2steering_ws/install\local_setup.ps1"
-_colcon_prefix_chain_powershell_source_script "/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install\local_setup.ps1"
+_colcon_prefix_chain_powershell_source_script "/home/mcmeny/utfr_dv/install\local_setup.ps1"
 
 # source this prefix
 $env:COLCON_CURRENT_PREFIX=(Split-Path $PSCommandPath -Parent)

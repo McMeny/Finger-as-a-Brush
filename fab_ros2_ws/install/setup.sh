@@ -51,7 +51,7 @@ COLCON_CURRENT_PREFIX="/home/mcmeny/eye2steering_ws/install"
 _colcon_prefix_chain_sh_source_script "$COLCON_CURRENT_PREFIX/local_setup.sh"
 
 # setting COLCON_CURRENT_PREFIX avoids relying on the build time prefix of the sourced script
-COLCON_CURRENT_PREFIX="/mnt/c/Users/minua/OneDrive/Documents/PlatformIO/Projects/finger_brush/install"
+COLCON_CURRENT_PREFIX="/home/mcmeny/utfr_dv/install"
 _colcon_prefix_chain_sh_source_script "$COLCON_CURRENT_PREFIX/local_setup.sh"
 
 

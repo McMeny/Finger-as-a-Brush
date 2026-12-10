@@ -1,0 +1,3 @@
+[console_scripts]
+reference_path = fab_sim.reference_path:main
+

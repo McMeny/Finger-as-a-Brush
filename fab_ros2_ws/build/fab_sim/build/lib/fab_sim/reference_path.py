@@ -23,8 +23,6 @@ import os
 import mujoco
 import numpy as np
 
-
-
 def _find_model_path(filename='ackermann_car.xml'):
     """Find the car XML in the source tree, else in the colcon install."""
     src = os.path.join(os.path.dirname(os.path.abspath(__file__)),
@@ -122,6 +120,52 @@ def make_curved_path(length=2.2, amplitude=0.25, wavelength=2.5,
     return np.column_stack([xs, ys])
 
 
+# Corner points of a kinked path like the green "path" in the book's pure
+# pursuit figure (Fig. 28): it starts just behind the car, slightly to its
+# right, and runs mostly straight ahead with a few gentle kinks to the left.
+# World coordinates (m).
+KINKED_CORNERS = [
+    (-0.20, -0.03),   # just behind the rear axle, slightly right
+    (0.15, 0.05),     # crosses the car's centreline, drifting left
+    (0.55, 0.10),
+    (0.95, 0.22),
+    (1.35, 0.30),
+    (1.75, 0.45),
+]
+
+
+def make_polyline_path(corners=KINKED_CORNERS, spacing=0.02):
+    """
+    Return a path made of straight segments joining the given corner points.
+
+    Each segment is filled with waypoints about `spacing` apart, so the
+    controller sees the same 2 cm spacing as the smooth paths. The corners are
+    sharp (infinite curvature exactly at the corner); pure pursuit rounds them
+    off because it aims `lookahead` metres ahead.
+
+    Parameters
+    ----------
+    corners : list of (x, y)
+        Corner points in world coordinates, in driving order.
+    spacing : float
+        Approximate distance between waypoints (m).
+
+    Returns
+    -------
+    path : (N, 2) ndarray
+        Waypoints [x, y] in world coordinates, in driving order.
+
+    """
+    corners = np.asarray(corners, dtype=float)
+    pieces = []
+    for p0, p1 in zip(corners[:-1], corners[1:]):
+        n = max(int(np.ceil(np.linalg.norm(p1 - p0) / spacing)), 1)
+        t = np.linspace(0.0, 1.0, n, endpoint=False)[:, None]
+        pieces.append(p0 + t * (p1 - p0))
+    pieces.append(corners[-1:])
+    return np.vstack(pieces)
+
+
 def path_heading_and_curvature(path):
     """
     Return heading (rad) and signed curvature (1/m) at every waypoint.
@@ -203,13 +247,21 @@ def load_model_with_path(path=None, model_path=MODEL_PATH):
 
 
 def main():
+    import sys
+
     import mujoco.viewer
 
-    model, data, path = load_model_with_path()
-    _, curvature = path_heading_and_curvature(path)
+    # python3 -m fab_sim.reference_path          -> quarter-circle arc
+    # python3 -m fab_sim.reference_path kinked   -> green-style kinked path
+    kinked = len(sys.argv) > 1 and sys.argv[1] == 'kinked'
+    path = make_polyline_path() if kinked else make_arc_path()
+
+    model, data, path = load_model_with_path(path)
     print(f'Path: {len(path)} points, from {path[0]} to {path[-1]}')
-    print(f'Tightest radius: {1.0 / np.max(np.abs(curvature)):.2f} m '
-          f'(car minimum ~{0.16 / np.tan(0.5):.2f} m)')
+    if not kinked:
+        _, curvature = path_heading_and_curvature(path)
+        print(f'Tightest radius: {1.0 / np.max(np.abs(curvature)):.2f} m '
+              f'(car minimum ~{0.16 / np.tan(0.5):.2f} m)')
     mujoco.viewer.launch(model, data)
 
 

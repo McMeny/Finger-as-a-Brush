@@ -4,3 +4,6 @@ source;share/fab_sim/hook/pythonpath.sh
 source;share/fab_sim/hook/ament_prefix_path.ps1
 source;share/fab_sim/hook/ament_prefix_path.dsv
 source;share/fab_sim/hook/ament_prefix_path.sh
+source;../../build/fab_sim/share/fab_sim/hook/pythonpath_develop.ps1
+source;../../build/fab_sim/share/fab_sim/hook/pythonpath_develop.dsv
+source;../../build/fab_sim/share/fab_sim/hook/pythonpath_develop.sh
